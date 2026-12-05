@@ -31,7 +31,7 @@ jobs:
           python -c "import neiro; print('neiro', neiro.__version__)"
           neiro models
       - name: Upload Python artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: python-dist
           path: |
@@ -108,7 +108,7 @@ jobs:
             --base-url "https://github.com/${{ github.repository }}/releases/download/${GITHUB_REF_NAME}" \
             --out src-tauri/target/release/bundle/nsis/latest.json
       - name: Upload desktop artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: desktop-${{ matrix.os }}
           path: |
